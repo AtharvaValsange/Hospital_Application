@@ -1,0 +1,39 @@
+1: Jira Planning
+Created 1 Epic: Hospital Application Deployment on AWS EKS
+Created stories for GitHub, Docker, EKS, Kubernetes, Helm, Storage
+Created subtasks and assigned them
+Tracked progress using Jira
+
+2: Source Code Governance
+Forked repository to GitHub
+Created feature branches
+Implemented Pull Request workflow
+Stored Dockerfiles, Kubernetes manifests, Helm charts, and documentation in GitHub
+
+3: Containerization
+Created Dockerfile
+Built Docker image and container
+
+4: Image Registry
+Created Docker Hub repository
+Tagged image using versioning
+Pushed image to Docker Hub
+
+5: AWS EKS Setup
+Created EKS Cluster
+
+6: Kubernetes Deployment
+Created Deployment YAML
+Created Service YAML
+Exposed application using LoadBalancer service type
+Created ConfigMap and Secret
+
+7: Persistent Storage
+Created Persistent Volume (PV)
+Created Persistent Volume Claim (PVC)
+
+8: Helmification
+Created Helm Chart
+Moved configurable values to values.yaml
+Deployed application using Helm on AWS 
+
